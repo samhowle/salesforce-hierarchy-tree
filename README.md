@@ -37,6 +37,10 @@ Click an image to open it at full size. The files are in [docs/previews](docs/pr
 rendered from this source with sample data outside Salesforce, so the card frame, buttons, search box and icons are
 stand-ins for the Lightning ones. A capture from an org can replace them later.
 
+If the images don't load (some networks block GitHub's image host), download the
+[repo as a ZIP](https://github.com/samhowle/salesforce-hierarchy-tree/archive/refs/heads/main.zip) and open
+`docs/hierarchy-tree-previews.html` from it. Previews 01 to 07 are built into that page, so it needs no network.
+
 ## What it does
 
 - **Three layouts** (*Layout*):
