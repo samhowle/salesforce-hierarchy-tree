@@ -13,11 +13,29 @@ everything deploys and the 27 Apex tests pass. All three layouts were rendered f
 harness. The look in Lightning Experience and on an LWR site is still to be checked by a person; see
 [What is proven, and where](#what-is-proven-and-where).
 
-![Hierarchy Tree design options](docs/previews/00-overview.png)
+<a href="https://raw.githubusercontent.com/samhowle/salesforce-hierarchy-tree/main/docs/previews/00-overview.png"><img src="docs/previews/00-overview.png" alt="Hierarchy Tree design options"></a>
 
-Each layout also has its own image in [docs/previews](docs/previews/), dated 2026-11-23. They were rendered from this source
-with sample data outside Salesforce, so the card frame, buttons, search box and icons are stand-ins for the Lightning
-ones. A capture from an org can replace them later.
+<table>
+<tr>
+<td valign="top" width="50%"><b>01 Tree</b><br>The default.<br><br><a href="https://raw.githubusercontent.com/samhowle/salesforce-hierarchy-tree/main/docs/previews/01-tree.png"><img src="docs/previews/01-tree.png" alt="Tree layout: one row per record, with a colored stripe for each branch"></a></td>
+<td valign="top" width="50%"><b>02 Columns</b><br>In the style of the standard Account Hierarchy.<br><br><a href="https://raw.githubusercontent.com/samhowle/salesforce-hierarchy-tree/main/docs/previews/02-columns.png"><img src="docs/previews/02-columns.png" alt="Columns layout: type, code, owner, revenue and a count of records below beside each name"></a></td>
+</tr>
+<tr>
+<td valign="top" colspan="2"><b>03 Org chart</b><br>For a small hierarchy, such as a leadership page.<br><br><a href="https://raw.githubusercontent.com/samhowle/salesforce-hierarchy-tree/main/docs/previews/03-org-chart.png"><img src="docs/previews/03-org-chart.png" alt="Org chart layout: cards three levels deep"></a></td>
+</tr>
+<tr>
+<td valign="top" width="50%"><b>04 Tree, section view</b><br>Zoomed into Europe, with the current record (Spain) highlighted.<br><br><a href="https://raw.githubusercontent.com/samhowle/salesforce-hierarchy-tree/main/docs/previews/04-tree-section-view.png"><img src="docs/previews/04-tree-section-view.png" alt="Section view: breadcrumb, banner and the Europe branch"></a></td>
+<td valign="top" width="50%"><b>05 Tree, branch colors off</b><br>The same tree with the stripes turned off.<br><br><a href="https://raw.githubusercontent.com/samhowle/salesforce-hierarchy-tree/main/docs/previews/05-tree-no-branch-colors.png"><img src="docs/previews/05-tree-no-branch-colors.png" alt="Tree layout without branch colors"></a></td>
+</tr>
+<tr>
+<td valign="top" width="50%"><b>06 Narrow: tree</b><br>Below 640 pixels wide. Columns falls back to this.<br><br><a href="https://raw.githubusercontent.com/samhowle/salesforce-hierarchy-tree/main/docs/previews/06-narrow-tree.png"><img src="docs/previews/06-narrow-tree.png" alt="Tree in a narrow space" width="260"></a></td>
+<td valign="top" width="50%"><b>07 Narrow: org chart</b><br>Cards stack as a compact, indented list.<br><br><a href="https://raw.githubusercontent.com/samhowle/salesforce-hierarchy-tree/main/docs/previews/07-narrow-org-chart.png"><img src="docs/previews/07-narrow-org-chart.png" alt="Org chart in a narrow space: stacked cards" width="260"></a></td>
+</tr>
+</table>
+
+Click an image to open it at full size. The files are in [docs/previews](docs/previews/), dated 2026-11-23. They were
+rendered from this source with sample data outside Salesforce, so the card frame, buttons, search box and icons are
+stand-ins for the Lightning ones. A capture from an org can replace them later.
 
 ## What it does
 
